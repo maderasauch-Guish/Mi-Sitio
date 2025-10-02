@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diseño de Muebles en Madera</title>
+  <meta name="description" content="Diseño de salas esquineras, vanities de baño y muebles a medida en encino, nogal y parota.">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+<header class="nav">
+  <div class="container">
+    <a class="brand" href="#inicio">Muebles<span class="dot">.</span></a>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto" class="btn">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<section id="inicio" class="hero">
+  <div class="container">
+    <h1>Muebles de Madera a Medida</h1>
+    <p>Diseño de salas esquineras, vanities de baño y piezas únicas en encino americano, nogal y parota. Estética premium, funcionalidad y pet‑friendly.</p>
+    <a href="#galeria" class="btn">Ver galería</a>
+  </div>
+</section>
+
+<section id="servicios" class="section">
+  <div class="container">
+    <h2>Servicios</h2>
+    <div class="cards">
+      <article>
+        <h3>Salas esquineras</h3>
+        <p>Diseños personalizados de sillones con cojines integrados, estructura robusta y acabados en piel o tela.</p>
+      </article>
+      <article>
+        <h3>Vanities de baño</h3>
+        <p>Combinación de parota con mármol, vistas internas y planos para fabricación.</p>
+      </article>
+      <article>
+        <h3>Diseño CAD</h3>
+        <p>Modelado en SketchUp de vistas esquemáticas internas, uniones de madera y medidas exactas.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="section alt">
+  <div class="container">
+    <h2>Galería</h2>
+    <div class="gallery">
+      <figure><img src="assets/sofa.svg" alt=""><figcaption>Seccional encino + piel</figcaption></figure>
+      <figure><img src="assets/vanity.svg" alt=""><figcaption>Vanity parota + mármol</figcaption></figure>
+      <figure><img src="assets/joints.svg" alt=""><figcaption>Vista esquemática interna</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="section contact">
+  <div class="container">
+    <h2>Contacto</h2>
+    <p>¿Quieres un mueble a medida? Escríbeme.</p>
+    <ul>
+      <li>✉️ <a href="mailto:tu.correo@ejemplo.com">tu.correo@ejemplo.com</a></li>
+      <li>📞 +52 55 0000 0000</li>
+    </ul>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>© <span id="year"></span> Muebles a Medida</p>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="250" fill="#f6f6f6"/>
+<rect x="60" y="60" width="280" height="60" rx="6" fill="#d6c1a7" stroke="#b79a7a"/>
+<rect x="60" y="130" width="280" height="60" rx="6" fill="#d6c1a7" stroke="#b79a7a"/>
+<path d="M60 90 L340 90" stroke="#8b6b4f" stroke-dasharray="6 6"/>
+<path d="M60 160 L340 160" stroke="#8b6b4f" stroke-dasharray="6 6"/>
+<text x="120" y="30" font-size="12">Vista esquemática interna</text>
+</svg>

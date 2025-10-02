@@ -1,0 +1,17 @@
+body{margin:0;font-family:sans-serif;color:#111}
+a{text-decoration:none;color:inherit}
+.container{max-width:1000px;margin:0 auto;padding:20px}
+.nav{background:#fff;border-bottom:1px solid #eee;position:sticky;top:0}
+.nav .container{display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:bold;font-size:20px}.brand .dot{color:#a26a3d}
+.nav a{margin-left:15px;font-weight:600}
+.btn{background:#a26a3d;color:#fff;padding:8px 14px;border-radius:6px}
+.hero{background:#faf5f0;padding:60px 20px;text-align:center}
+.hero h1{font-size:36px;margin-bottom:12px}
+.section{padding:40px 20px}
+.section.alt{background:#f9f9f9}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.cards article{border:1px solid #ddd;padding:16px;border-radius:10px;background:#fff}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.contact ul{list-style:none;padding:0}
+.footer{border-top:1px solid #eee;text-align:center;padding:14px;font-size:14px}
